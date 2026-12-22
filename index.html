@@ -105,12 +105,16 @@
     </style>
   <style id="interreg-logo-css">
       /* Interreg logo fills the whole left side of the header */
-      #root header { height: 76px !important; padding-left: 0 !important; }
-      #root header img { height: 76px !important; border-radius: 0 !important; }
+      /* logo-margins: same as challenges.html */
+      #root header { height: 92px !important; padding-left: 22px !important; }
+      #root [style*="width: 380px"][style*="position: fixed"] { top: 92px !important; }
+      #root header img { height: 72px !important; border-radius: 4px !important; }
       #root header button { white-space: nowrap; }
       #root header > div:first-child > div { display: none; }
       @media screen and (max-width: 768px) {
-        #root header, #root header img { height: 60px !important; }
+        #root header { height: 72px !important; padding-left: 10px !important; }
+        #root header img { height: 52px !important; }
+        #root [style*="width: 380px"][style*="position: fixed"] { top: 72px !important; }
       }
     </style>
   </head>
